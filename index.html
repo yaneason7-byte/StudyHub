@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHub | Your Student Workspace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h1 class="logo">StudyHub<span>.</span></h1>
+
+        <p class="menu-label">WORKSPACE</p>
+        <nav>
+            <a href="#dashboard" class="nav-link active">⌂ Dashboard</a>
+            <a href="#assignments" class="nav-link">▤ Assignments</a>
+            <a href="#assessments" class="nav-link">📅 Assessments</a>
+            <a href="#timer" class="nav-link">◷ Study Timer</a>
+            <a href="#subjects" class="nav-link">▦ Subjects</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>STAY FOCUSED.</p>
+            <span>Small steps. Big results.</span>
+        </div>
+    </aside>
+
+    <main class="main-content" id="dashboard">
+
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">YOUR PERSONAL WORKSPACE</p>
+                <h2>Good day! 👋</h2>
+            </div>
+            <div class="date-label" id="today"></div>
+        </header>
+
+        <section class="welcome-banner">
+            <div>
+                <p class="eyebrow">WELCOME TO STUDYHUB</p>
+                <h2>Make today count.</h2>
+                <p>Organize your work, stay focused, and reach your goals.</p>
+            </div>
+            <div class="banner-icon">✦</div>
+        </section>
+
+        <!-- DASHBOARD STATISTICS -->
+        <section class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-icon">▤</span>
+                <p>Total assignments</p>
+                <h3 id="total-count">0</h3>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">✓</span>
+                <p>Completed</p>
+                <h3 id="completed-count">0</h3>
+            </div>
+
+            <div class="stat-card">
+                <span class="stat-icon">◷</span>
+                <p>Study sessions</p>
+                <h3 id="session-count">0</h3>
+            </div>
+        </section>
+
+        <!-- ASSIGNMENTS AND STUDY TIMER -->
+        <section class="content-grid">
+
+            <div class="panel" id="assignments">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">STAY ORGANIZED</p>
+                        <h3>My Assignments</h3>
+                    </div>
+                    <span class="panel-symbol">▤</span>
+                </div>
+
+                <form id="assignment-form">
+                    <input
+                        id="assignment-input"
+                        type="text"
+                        placeholder="Enter an assignment..."
+                        required
+                    >
+
+                    <select id="assignment-subject" required>
+                        <option value="">Choose a subject</option>
+                        <option value="Mathematics">Mathematics</option>
+                        <option value="Science">Science</option>
+                        <option value="English">English</option>
+                        <option value="Social Studies">Social Studies</option>
+                    </select>
+
+                    <input id="assignment-date" type="date">
+
+                    <button type="submit">+ Add</button>
+                </form>
+
+                <ul id="assignment-list">
+                    <li class="empty-message">
+                        No assignments yet. Add your first one!
+                    </li>
+                </ul>
+            </div>
+
+            <div class="panel timer-panel" id="timer">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">DEEP WORK</p>
+                        <h3>Study Timer</h3>
+                    </div>
+                    <span class="panel-symbol">◷</span>
+                </div>
+
+                <div class="timer-display" id="timer-display">25:00</div>
+                <p class="timer-caption">Stay focused. You've got this.</p>
+
+                <div class="timer-controls">
+                    <button id="start-timer">Start</button>
+                    <button id="reset-timer" class="secondary-button">
+                        Reset
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ASSESSMENT CALENDAR -->
+        <section class="panel assessment-panel" id="assessments">
+
+            <div class="panel-heading">
+                <div>
+                    <p class="eyebrow">PLAN AHEAD</p>
+                    <h3>Assessment Calendar</h3>
+                </div>
+                <span class="panel-symbol">📅</span>
+            </div>
+
+            <form id="assessment-form">
+
+                <input
+                    id="assessment-input"
+                    type="text"
+                    placeholder="Assessment name..."
+                    required
+                >
+
+                <select id="assessment-subject" required>
+                    <option value="">Choose subject</option>
+                    <option value="Mathematics">Mathematics</option>
+                    <option value="Science">Science</option>
+                    <option value="English">English</option>
+                    <option value="Social Studies">Social Studies</option>
+                </select>
+
+                <select id="assessment-type" required>
+                    <option value="">Assessment type</option>
+                    <option value="Test">Test</option>
+                    <option value="Quiz">Quiz</option>
+                    <option value="Project">Project</option>
+                    <option value="Presentation">Presentation</option>
+                    <option value="Exam">Exam</option>
+                </select>
+
+                <input
+                    id="assessment-date"
+                    type="date"
+                    required
+                >
+
+                <button type="submit">+ Add Assessment</button>
+
+            </form>
+
+            <div class="calendar-navigation">
+                <button id="previous-month" type="button">←</button>
+                <h3 id="calendar-month"></h3>
+                <button id="next-month" type="button">→</button>
+            </div>
+
+            <div id="calendar-grid" class="calendar-grid"></div>
+
+            <h3>Upcoming Assessments</h3>
+
+            <ul id="assessment-list">
+                <li class="empty-message">
+                    No assessments yet. Add your first one!
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- SUBJECTS -->
+        <section class="panel subjects-panel" id="subjects">
+
+            <div class="panel-heading">
+                <div>
+                    <p class="eyebrow">YOUR LEARNING</p>
+                    <h3>My Subjects</h3>
+                </div>
+            </div>
+
+            <div class="subjects-grid">
+
+                <a href="math.html" class="subject-card math">
+                    <span>📐</span>
+                    <h4>Mathematics</h4>
+                    <p>Numbers, equations & problem solving.</p>
+                </a>
+
+                <a href="science.html" class="subject-card science">
+                    <span>🔬</span>
+                    <h4>Science</h4>
+                    <p>Explore the world around you.</p>
+                </a>
+
+                <a href="english.html" class="subject-card english">
+                    <span>📚</span>
+                    <h4>English</h4>
+                    <p>Reading, writing & communication.</p>
+                </a>
+
+                <a href="social.html" class="subject-card social">
+                    <span>🌎</span>
+                    <h4>Social Studies</h4>
+                    <p>History, geography & society.</p>
+                </a>
+
+            </div>
+
+        </section>
+
+        <footer>
+            StudyHub © 2026 · Built for better learning.
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
