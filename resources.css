@@ -1,0 +1,259 @@
+/* Resource Library - additions for StudyHub */
+.resources-panel {
+    margin-bottom: 25px;
+    scroll-margin-top: 20px;
+}
+
+.resources-intro {
+    color: #85899a;
+    font-size: 13px;
+    margin-top: -10px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.resource-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.resource-stat {
+    background: #f4f3ff;
+    border-radius: 11px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.resource-stat strong {
+    color: #625bd0;
+    font-size: 25px;
+}
+
+.resource-stat span {
+    color: #85899a;
+    font-size: 12px;
+}
+
+.resource-layout {
+    display: grid;
+    grid-template-columns: minmax(240px, 0.85fr) minmax(0, 1.4fr);
+    gap: 18px;
+    align-items: start;
+}
+
+.resource-form-card,
+.resource-list-card {
+    border: 1px solid #eaebf2;
+    border-radius: 12px;
+    padding: 19px;
+    min-width: 0;
+}
+
+.resource-form-card h3,
+.resource-list-heading h3 {
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+#resource-form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+#resource-form label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #555a70;
+    margin-top: 4px;
+}
+
+#resource-form input,
+#resource-form select,
+#resource-form textarea,
+.resource-filters select {
+    width: 100%;
+    min-width: 0;
+    padding: 11px;
+    border: 1px solid #e3e4ed;
+    border-radius: 8px;
+    outline: none;
+    font: inherit;
+    font-size: 13px;
+    background: white;
+    color: #20243a;
+}
+
+#resource-form input:focus,
+#resource-form select:focus,
+#resource-form textarea:focus,
+.resource-filters select:focus {
+    border-color: #7770e8;
+}
+
+#resource-form textarea {
+    resize: vertical;
+}
+
+#resource-form [hidden] {
+    display: none !important;
+}
+
+.resource-help {
+    color: #88899c;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.resource-message {
+    min-height: 16px;
+    color: #398363;
+    font-size: 12px;
+}
+
+.resource-list-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.resource-list-heading p {
+    color: #88899c;
+    font-size: 12px;
+}
+
+.resource-filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+    margin-bottom: 14px;
+}
+
+.resource-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.resource-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid #ececf3;
+    border-radius: 10px;
+    background: #fafaff;
+    min-width: 0;
+}
+
+.resource-item-main {
+    display: flex;
+    gap: 11px;
+    min-width: 0;
+    flex: 1;
+}
+
+.resource-item-icon {
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.resource-item-details {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.resource-item-details strong {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.resource-item-details small {
+    color: #85899a;
+    font-size: 11px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.resource-item-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.resource-item-actions a,
+.resource-item-actions button {
+    display: inline-block;
+    padding: 7px 9px;
+    border: 0;
+    border-radius: 7px;
+    background: #eeeefa;
+    color: #625bd0;
+    font: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.resource-item-actions .resource-delete {
+    background: #f0eeee;
+    color: #a14b4b;
+}
+
+.resource-badge {
+    display: inline-block;
+    width: fit-content;
+    padding: 3px 7px;
+    border-radius: 20px;
+    background: #eeedff;
+    color: #625bd0;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.resource-guide-preview {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    color: #555a70;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 4px;
+    max-height: 110px;
+    overflow: auto;
+}
+
+@media (max-width: 850px) {
+    .resource-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .resource-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .resource-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .resource-item {
+        flex-direction: column;
+    }
+
+    .resource-item-actions {
+        justify-content: flex-start;
+        width: 100%;
+    }
+}
